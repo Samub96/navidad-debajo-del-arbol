@@ -24,10 +24,10 @@ export const gifts = [
     title: "Palabras que no te he dicho",
     teaser: "Las que se quedaron a medio camino entre la cabeza y la boca. Ahora tienen papel.",
     blocks: [
-      { type: "paragraph", text: "Hay frases que se ensayan en silencio y nunca llegan. Se quedan en el trayecto a casa, en una pausa de una conversación, en la última línea de un mensaje que se acaba borrando. Este regalo es simplemente un sitio donde dejarlas salir." },
-      { type: "quote", text: "No hace falta que todas las palabras sean grandes. A veces basta con que sean tuyas." },
-      { type: "paragraph", text: "Aquí irá la carta que quieras escribirle. Puede ser larga, puede ser corta, puede empezar por una disculpa o por una fecha. Lo importante es que suene a ti, no a una postal." },
-      { type: "note", text: "rellena este espacio con tus palabras →" }
+      { type: "paragraph", text: "Hay frases que se ensayan en silencio y nunca llegan. tal vez por temor, por duda o por la simple razón de que no se atreven a salir. Este regalo es simplemente un sitio donde dejarlas salir." },
+      { type: "quote", text: "Basicamente  sabes lo que siento por ti, pero eso no quita que me guste decirlo." },
+      { type: "paragraph", text: "No sé si haya muchas cosas que todavía no sepas de lo que siento por ti. Siempre he intentado ser directo con mis sentimientos y demostrarte lo importante que eres para mí. Ha sido tan bonito coincidir contigo que, sinceramente, pocas cosas me quedan por decirte. Quizás lo único que no te he dicho con suficiente claridad es que me ilusiona imaginar una vida a tu lado; tanto, que si algún día se presenta la oportunidad, sería capaz de hacer mis maletas, dejar muchas cosas atrás y comenzar una nueva etapa contigo. No sé qué nos tenga preparado el futuro, pero sí sé que me encantaría seguir construyéndolo contigo" },
+      { type: "note", text: "Abre la siguiente carta →" }
     ]
   },
   {
@@ -37,10 +37,15 @@ export const gifts = [
     title: "Cosas que guardaría para siempre",
     teaser: "Una galería pequeña de instantes que no necesitan explicación.",
     blocks: [
-      { type: "paragraph", text: "No son las fotografías perfectas las que se quedan. Son las que tienen un poco de grano, una luz rara, una risa a medio capturar. Estas son las que me gustaría guardar, aunque nadie más las entienda." },
-      { type: "photo", src: "", caption: "Aquí va una fotografía tuya. Coloca la ruta en src." },
-      { type: "photo", src: "", caption: "Otra imagen, otro momento, otra luz distinta." },
-      { type: "paragraph", text: "Si algún día se nos olvida cómo fue, aquí seguirán esperando." }
+      { type: "paragraph", text: "La noche de gala fue, sin duda, uno de esos recuerdos que se quedan guardados para siempre. Solo nosotros conocemos todo el contexto de lo que pasó aquella noche, pero hay algo que difícilmente podría olvidar: cómo te veías con ese vestido. Tenías una combinación de elegancia, porte y encanto que me dejó completamente embobado. No sé si en ese momento teníamos muy claro qué estaba pasando entre nosotros; recuerdo incluso que intentaba hacerme el desentendido con algunas indirectas tuyas para evitar cualquier momento incómodo. Pero, siendo sincero, desde aquella noche algo cambió en mi cabeza. Me costaba dejar de mirarte y creo que, sin darme cuenta, ya estabas haciendo un desastre bastante bonito en mi cabeza, cambiaste mi quimica." },
+      { type: "photo", src: "assets/cami.jpeg", caption: "Lo sexy que estabas en ese vestido" },
+
+      { type: "paragraph", text: "Creo que uno de los recuerdos que guardaría para siempre sería \"nuestra primera cita\", aquella noche en la que pedimos sushi y compartimos un rato entre risas, conversaciones y hasta sesiones de estudio, mientras hacíamos coworking con tu trabajo, el mío e IEEE. Quizás para alguien más solo fue una noche cualquiera, pero para mí tuvo algo especial. Fue una de esas primeras veces en las que empecé a descubrir lo bonito que era compartir mi tiempo contigo y, sobre todo, sentir cosas que pensaba que nunca llegaría a sentir: sentirme querido, acompañado y especial para alguien. Si pudiera volver a vivir una noche, probablemente elegiría esa, porque sin saberlo estábamos construyendo uno de mis recuerdos favoritos contigo." },
+      { type: "photo", src: "./assets/sushi.jpeg", caption: "Nuestra primera cita" },
+      { type: "paragraph", text: "Otro recuerdo que guardaría para siempre fue nuestro reencuentro, de la manera más random posible, en un evento de IEEE que, en principio, no tenía nada que ver con nosotros. Pero creo que lo que más se quedó conmigo fue aquella frase tuya: «Aquí entre nos, yo voy por ti». No tienes idea de lo que provocó en mí escuchar eso. Por primera vez me vi anhelando llegar a una fecha puntual, contando los días para volver a verte y sintiendo que, entre más cerca estaba ese momento, más lento pasaba el tiempo. Fue una mezcla que nunca había experimentado: compartir algo que me apasiona como IEEE y, al mismo tiempo, tener la ilusión de compartirlo contigo. Creo que pocas veces he sentido tanta emoción esperando algo, y qué bonito fue descubrir que lo que más esperaba no era el evento, sino verte a ti" },
+      { type: "photo", src: "./assets/ibague.jpeg", caption: "un fin de semana inolvidable" },
+      
+      
     ]
   },
   {
