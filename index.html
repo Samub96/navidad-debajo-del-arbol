@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Debajo del Árbol — un lugar para guardar lo que importa.">
+  <meta name="theme-color" content="#172D27">
+  <title>Debajo del Árbol · Un lugar para guardar lo que importa</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+  <canvas id="snowfall" class="snowfall" aria-hidden="true"></canvas>
+
+  <header class="site-header" id="nav-root"></header>
+
+  <main id="contenido">
+    <section class="chapter chapter--hero" id="inicio" aria-labelledby="hero-title">
+      <div id="hero-root"></div>
+    </section>
+
+    <section class="chapter chapter--paper" id="regalos" aria-labelledby="gifts-title">
+      <div id="gifts-root"></div>
+    </section>
+
+    <section class="chapter chapter--paper chapter--paper-soft" id="escritos" aria-labelledby="writings-title">
+      <div id="writings-root"></div>
+    </section>
+
+    <section class="chapter chapter--forest" id="recuerdos" aria-labelledby="memories-title">
+      <div id="memories-root"></div>
+    </section>
+
+    <section class="chapter chapter--letter" id="carta" aria-labelledby="letter-title">
+      <div id="letter-root"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer-root"></footer>
+
+  <noscript>
+    <p class="noscript">Esta carta necesita JavaScript para abrirse. Por favor, actívalo para descubrir lo que hay debajo del árbol.</p>
+  </noscript>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

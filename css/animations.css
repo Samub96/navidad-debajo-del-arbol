@@ -1,0 +1,114 @@
+/* ============================================================
+   ANIMATIONS — keyframes, revelado por scroll y reduced motion
+   Todas las animaciones usan transform/opacity para no penalizar
+   el rendimiento en móvil.
+   ============================================================ */
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.45; transform: scale(0.85); }
+  50% { opacity: 1; transform: scale(1.18); }
+}
+
+.tree__light {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: twinkle 3.4s ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+.tree__star {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.5; transform: scale(0.9); }
+  50% { opacity: 1; transform: scale(1.15); }
+}
+
+@keyframes sweep {
+  0% { transform: translateX(-100%); }
+  55%, 100% { transform: translateX(100%); }
+}
+
+@keyframes ornament-sway {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -4px; }
+}
+
+@keyframes star-glow {
+  0%, 100% { opacity: 0.72; transform: rotate(-3deg) scale(0.96); }
+  50% { opacity: 1; transform: rotate(3deg) scale(1.05); }
+}
+
+/* ---------- Revelado al entrar en viewport ---------- */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.85s cubic-bezier(0.2, 0.75, 0.25, 1),
+              transform 0.85s cubic-bezier(0.2, 0.75, 0.25, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.reveal[data-reveal="fade"] { transform: none; }
+.reveal[data-reveal="scale"] { transform: scale(0.94); }
+.reveal[data-reveal="left"] { transform: translateX(-30px); }
+
+/* ---------- Revelado progresivo de la carta ---------- */
+
+.letter-sheet__line {
+  opacity: 0;
+  transform: translateY(14px);
+}
+
+.letter-sheet__line.is-revealed {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.9s ease, transform 0.9s cubic-bezier(0.2, 0.75, 0.25, 1);
+  transition-delay: var(--line-delay, 0ms);
+}
+
+/* ---------- Transición cinematográfica de la portada ---------- */
+
+.cinema-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  pointer-events: none;
+  background: radial-gradient(circle at var(--origin-x, 50%) var(--origin-y, 60%), var(--gold-soft), var(--wine) 55%, var(--forest-deep) 100%);
+  opacity: 0;
+  transform: scale(0.01);
+  border-radius: 50%;
+}
+
+/* ---------- Respeto por prefers-reduced-motion ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal,
+  .reveal.is-visible,
+  .letter-sheet__line,
+  .letter-sheet__line.is-revealed {
+    opacity: 1;
+    transform: none;
+  }
+
+  .snowfall { display: none; }
+  .ornament { animation: none; }
+}
