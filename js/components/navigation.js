@@ -3,9 +3,8 @@
 import { qs, qsa, starSvg } from "../lib/dom.js";
 
 const LINKS = [
+  { id: "collage", label: "El collage" },
   { id: "regalos", label: "Regalos" },
-  { id: "escritos", label: "Escritos" },
-  { id: "recuerdos", label: "Recuerdos" },
   { id: "carta", label: "La carta" }
 ];
 

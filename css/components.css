@@ -797,3 +797,276 @@ object-position: center;}
   .letter-sheet { padding: 1.8rem 1.4rem; }
   .envelope__seal { width: 48px; }
 }
+
+/* ------------------- COLLAGE NAVIDEÑO ---------------------- */
+
+.collage-board {
+  position: relative;
+  width: 100%;
+  max-width: 1040px;
+  margin-inline: auto;
+  aspect-ratio: 1 / 1.9;
+  border: 1px solid rgba(73, 58, 50, 0.14);
+  background:
+    repeating-linear-gradient(0deg, transparent, transparent 27px, rgba(73, 58, 50, 0.035) 28px),
+    linear-gradient(150deg, #F7EFE2, #EADBC4);
+  box-shadow: var(--shadow-soft), inset 0 0 60px rgba(113, 61, 67, 0.07);
+  overflow: hidden;
+}
+
+.collage-board__glow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse 60% 50% at 50% 45%, rgba(198, 165, 106, 0.16), transparent 75%);
+}
+
+.collage-piece {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: var(--w);
+  /* x/y son la esquina superior izquierda, en % del tablero. */
+  transform: rotate(var(--rot));
+  padding: 0.65rem 0.65rem 0.9rem;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  text-align: left;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), filter 0.35s ease, z-index 0s;
+  z-index: 3;
+}
+
+.collage-piece img {
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.collage-piece:hover,
+.collage-piece:focus-visible {
+  transform: translateY(-4px) rotate(0deg) scale(1.04);
+  filter: drop-shadow(0 16px 24px rgba(9, 20, 16, 0.26));
+  z-index: 8;
+}
+
+.collage-piece.is-dragging {
+  transform: rotate(0deg) scale(1.04);
+  cursor: grabbing;
+  filter: drop-shadow(0 24px 34px rgba(9, 20, 16, 0.34));
+  z-index: 20;
+}
+
+.collage-piece__tag {
+  display: block;
+  font-size: 0.55rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--wine);
+  margin-bottom: 0.35rem;
+}
+
+.collage-piece__title {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 1.9vw, 1.5rem);
+  line-height: 1.1;
+  margin-bottom: 0.35rem;
+}
+
+.collage-piece__caption {
+  display: block;
+  font-family: var(--font-hand);
+  font-size: 1rem;
+  line-height: 1.2;
+  color: var(--wine);
+}
+
+.collage-piece__excerpt {
+  display: block;
+  font-size: clamp(0.62rem, 1vw, 0.76rem);
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
+.collage-piece__from {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-family: var(--font-hand);
+  font-size: 0.95rem;
+  color: var(--wine);
+}
+
+/* Fotos tipo polaroid */
+.collage-piece--photo {
+  background: #FCF8EF;
+  padding: 0.6rem 0.6rem 1rem;
+  box-shadow: 0 10px 24px rgba(9, 20, 16, 0.18);
+  border: 1px solid rgba(73, 58, 50, 0.08);
+}
+
+.collage-piece__photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #E7D9C2;
+  margin-bottom: 0.55rem;
+}
+
+.collage-piece__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: var(--photo-fit, cover);
+  object-position: var(--photo-pos, center);
+  filter: sepia(0.14) saturate(0.9) contrast(1.02);
+}
+
+.collage-piece__photo--empty {
+  display: grid;
+  place-items: center;
+  font-family: var(--font-hand);
+  font-size: 1.1rem;
+  color: var(--ink-soft);
+  background: repeating-linear-gradient(45deg, #EDE0CB, #EDE0CB 8px, #E6D6BC 8px, #E6D6BC 16px);
+}
+
+/* Notas manuscritas */
+.collage-piece--note {
+  padding: 1.35rem 1.2rem 1.1rem;
+  background: linear-gradient(160deg, #FBF1D8, #F4E4BA);
+  box-shadow: 0 10px 22px rgba(9, 20, 16, 0.14);
+  border: 1px solid rgba(198, 165, 106, 0.35);
+}
+
+.collage-piece--note .collage-piece__excerpt {
+  font-family: var(--font-hand);
+  font-size: 1.12rem;
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+.collage-piece__tape {
+  position: absolute;
+  top: -0.55rem;
+  left: 50%;
+  width: 4.5rem;
+  height: 1.25rem;
+  transform: translateX(-50%) rotate(-2deg);
+  background: rgba(226, 206, 160, 0.75);
+  box-shadow: 0 1px 3px rgba(9, 20, 16, 0.1);
+}
+
+/* Recortes de escritos */
+.collage-piece--writing {
+  padding: 1rem 1.1rem;
+  background: linear-gradient(180deg, #FBF5EA, #EFE3D0);
+  border-left: 2px solid var(--wine);
+  box-shadow: 0 8px 20px rgba(9, 20, 16, 0.12);
+}
+
+.collage-board__hint {
+  position: absolute;
+  right: 1.1rem;
+  bottom: 0.7rem;
+  font-size: 1rem;
+  color: var(--wine);
+  opacity: 0.7;
+}
+
+.collage-board__reset {
+  position: absolute;
+  left: 1.1rem;
+  bottom: 0.7rem;
+  z-index: 9;
+  padding: 0.2rem 0.35rem;
+  border: 0;
+  background: transparent;
+  color: var(--wine);
+  font-family: var(--font-hand);
+  font-size: 1rem;
+  cursor: pointer;
+  opacity: 0.55;
+  transition: opacity 0.25s ease;
+}
+
+.collage-board__reset:hover,
+.collage-board__reset:focus-visible { opacity: 1; }
+
+@media (min-width: 721px) {
+  .collage-piece { touch-action: none; }
+}
+
+/* Modal del collage */
+.collage-modal__photo {
+  margin-bottom: 1.4rem;
+}
+
+.collage-modal__photo img {
+  width: 100%;
+  max-height: min(62vh, 520px);
+  height: auto;
+  object-fit: contain;
+  background: #E7D9C2;
+  filter: sepia(0.12) saturate(0.92);
+}
+
+.collage-modal__text p { margin-bottom: 1rem; }
+
+.collage-modal__date {
+  font-size: 0.65rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--wine);
+}
+
+@media (max-width: 720px) {
+  .collage-board {
+    aspect-ratio: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1.25rem;
+  }
+
+  .collage-piece {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: 100%;
+    transform: none !important;
+  }
+
+  .collage-piece:hover,
+  .collage-piece:focus-visible {
+    transform: scale(1.01) !important;
+  }
+
+  .collage-piece__excerpt { font-size: 0.8rem; }
+  .collage-board__hint { display: none; }
+  .collage-board__reset {
+    position: static;
+    justify-self: start;
+    opacity: 0.8;
+  }
+}
+
+/* Entrada suave de las piezas sin pelear con su transform de posición. */
+@keyframes collage-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.collage-board .collage-piece {
+  animation: collage-in 0.7s ease both;
+  animation-delay: calc(220ms + var(--i, 0) * 90ms);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .collage-board .collage-piece { animation: none; }
+}

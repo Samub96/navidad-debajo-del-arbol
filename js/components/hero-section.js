@@ -22,7 +22,7 @@ export function mountHero(root) {
           </button>
           <span class="hero__annotation handwritten">hecho con cariño, para ti</span>
         </div>
-        <a class="hero__scroll" href="#regalos">
+        <a class="hero__scroll" href="#collage">
           <span class="hero__scroll-line" aria-hidden="true"></span>
           o baja despacio
         </a>
@@ -38,7 +38,7 @@ export function mountHero(root) {
 }
 
 async function cinematicTransition(button, event) {
-  const target = document.getElementById("regalos");
+  const target = document.getElementById("collage");
   if (!target) return;
 
   if (prefersReducedMotion()) {

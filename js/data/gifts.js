@@ -44,7 +44,7 @@ export const gifts = [
       { type: "photo", src: "./assets/sushi.jpeg", caption: "Nuestra primera cita" },
       { type: "paragraph", text: "Otro recuerdo que guardaría para siempre fue nuestro reencuentro, de la manera más random posible, en un evento de IEEE que, en principio, no tenía nada que ver con nosotros. Pero creo que lo que más se quedó conmigo fue aquella frase tuya: «Aquí entre nos, yo voy por ti». No tienes idea de lo que provocó en mí escuchar eso. Por primera vez me vi anhelando llegar a una fecha puntual, contando los días para volver a verte y sintiendo que, entre más cerca estaba ese momento, más lento pasaba el tiempo. Fue una mezcla que nunca había experimentado: compartir algo que me apasiona como IEEE y, al mismo tiempo, tener la ilusión de compartirlo contigo. Creo que pocas veces he sentido tanta emoción esperando algo, y qué bonito fue descubrir que lo que más esperaba no era el evento, sino verte a ti" },
       { type: "photo", src: "./assets/ibague.jpeg", caption: "un fin de semana inolvidable" },
-      
+      { type: "note", text: "Abre la siguiente carta →" }
       
     ]
   },
@@ -57,7 +57,7 @@ export const gifts = [
     blocks: [
       { type: "paragraph", text: "Toda música termina pareciéndose a alguien. Estas son las que, de algún modo, se me quedaron pegadas a ti." },
       { type: "songs", items: songs },
-      { type: "note", text: "sustituye los títulos por vuestras canciones →" }
+      { type: "note", text: "Abre la siguiente carta →" }
     ]
   },
   {

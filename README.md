@@ -2,7 +2,7 @@
 
 Una experiencia web romántica y literaria: un pequeño universo navideño construido para una persona especial.
 
-> Debajo del Colchón guarda sus escritos. Debajo del Árbol guarda mi regalo.
+> Debajo del Colchón guarda sus escritos. Debajo del Árbol guarda lo que siento por ti.
 
 ## Verlo en local
 
@@ -23,28 +23,43 @@ Abre `http://localhost:8000`.
 
 No hace falta configurar un `base`: todas las rutas son relativas.
 
+## Estructura de la experiencia
+
+1. **Portada** — invitación con el árbol y transición cinematográfica.
+2. **El collage** — tablero con fotos, notas y escritos mezclados. Es el corazón del regalo: muestra lo importante que es ella para mí y para mi vida. Cada pieza se abre para leer su mensaje completo.
+3. **Regalos** — los cinco sobres interactivos de siempre.
+4. **La carta** — cierre emocional con el sobre y la carta línea a línea.
+
+Los escritos de *Debajo del Colchón* ya no son una lista separada: viven como recortes dentro del collage, junto a las fotos y los mensajes nuevos.
+
 ## Dónde editar el contenido
 
 | Quieres cambiar | Archivo |
 |---|---|
+| Las piezas del collage (fotos, notas y escritos) | `js/data/collage.js` |
 | Los 5 regalos y su contenido | `js/data/gifts.js` |
 | Las canciones y dedicatorias | `js/data/songs.js` |
-| Los 5 escritos completos | `js/data/writings.js` |
-| Los recuerdos del árbol (y su posición) | `js/data/memories.js` |
 | La carta final | `js/data/letter.js` |
 | Colores, tipografías y sombras | `css/base.css` (tokens `:root`) |
 | Textos fijos de la interfaz | `js/components/*.js` |
 
-### Añadir un recuerdo
+### Añadir una pieza al collage
 
-Copia un objeto en `js/data/memories.js` y cambia sus valores:
+Copia un objeto en `js/data/collage.js`. Cada pieza tiene:
 
-- `x`, `y`: posición del adorno sobre el árbol, en porcentaje.
-- `color`: color del adorno.
-- `photo`: ruta de la imagen, por ejemplo `assets/memories/nombre.jpg`. Si lo dejas vacío, se muestra un placeholder elegante.
-- `date`, `dedication`, `anecdote`: texto del recuerdo.
+- `type`: `photo` (polaroid), `note` (nota manuscrita) o `writing` (recorte de *Debajo del Colchón*).
+- `title`, `tag`, `caption`, `text`: lo que se muestra en la pieza y en su lectura completa.
+- `src`: ruta de la imagen para `photo` (por ejemplo `assets/cami.jpeg`).
+- `x`, `y`: posición sobre el tablero, en porcentaje.
+- `rot`, `w`: rotación en grados y ancho en porcentaje.
 
-Las fotos van en `assets/memories/`. Optimízalas antes de subirlas (JPEG/WebP, ≤ 1600 px de ancho).
+Las fotos van en `assets/`. Optimízalas antes de subirlas (JPEG/WebP, ≤ 1600 px de ancho). En móvil las piezas se apilan automáticamente en una columna, ignorando `x`/`y`.
+
+### Mover las piezas
+
+En escritorio puedes **arrastrar** cualquier pieza con ratón o dedo: la posición se guarda en `localStorage` (`navidad-debajo-del-arbol:collage-positions:v1`) para que el collage quede como lo deje cada persona. El botón **reiniciar collage ↺** borra esa posición guardada y vuelve a la composición original de `js/data/collage.js`.
+
+También puedes mover una pieza con el **teclado**: tabul hasta ella y usa las flechas (2% por pulsación, 5% con `Shift`). Un clic normal abre el mensaje; un arrastre no.
 
 ### Escribir la carta
 

@@ -10,7 +10,7 @@ export function mountGiftCollection(root) {
 
   root.innerHTML = `
     <div class="chapter-header reveal">
-      <span class="eyebrow chapter-header__eyebrow">I · El inventario</span>
+      <span class="eyebrow chapter-header__eyebrow">II · El inventario</span>
       <h2 class="chapter-header__title display" id="gifts-title">Lo que hay<br>debajo</h2>
       <p class="chapter-header__lead">Cinco regalos pequeños. Ninguno se puede devolver. Todos se pueden abrir más de una vez.</p>
       <span class="chapter-header__note handwritten">empieza por donde quieras</span>

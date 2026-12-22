@@ -13,7 +13,7 @@ export function mountFinalLetter(root) {
 
   root.innerHTML = `
     <div class="chapter-header reveal" style="text-align:center;margin-inline:auto">
-      <span class="eyebrow chapter-header__eyebrow">IV · El regalo final</span>
+      <span class="eyebrow chapter-header__eyebrow">III · El regalo final</span>
       <h2 class="chapter-header__title display" id="letter-title">Una carta<br>para ti</h2>
       <p class="chapter-header__lead" style="margin-inline:auto">Está cerrada. Tiene sello. Lo demás, mejor leerlo despacio.</p>
     </div>

@@ -8,10 +8,10 @@
 
 export const songs = [
   {
-    title: "[Título de la canción]",
-    artist: "[Artista]",
+    title: "EL AZOTE",
+    artist: "Criss & Ronny",
     dedication: "la que pondría cuando se nos dé por bailar en la cocina",
-    href: ""
+    href: "https://www.youtube.com/watch?v=hYeokQqDeEQ&t=5s"
   },
   {
     title: "[Título de la canción]",
