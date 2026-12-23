@@ -15,7 +15,7 @@ export const collage = [
     type: "note",
     tag: "Para ti",
     title: "Lo importante que eres para mí",
-    text: "Quise hacerte este rincón porque a veces las palabras se me quedan cortas cuando estoy contigo. Eres importante para mí de una forma tranquila y profunda: en cómo me escuchas, en cómo me haces reír y en cómo conviertes cualquier momento sencillo en algo que quiero guardar.",
+    text: "Quise hacerte este collage porque a veces las palabras se me quedan cortas cuando estoy contigo. Eres importante para mí de una forma tranquila y profunda: en cómo me escuchas, en cómo me haces reír y en cómo conviertes cualquier momento sencillo en algo que quiero guardar, me siento comodo a tu lado.",
     caption: "un mensaje que quería dejarte claro",
     x: 3, y: 2, rot: -2.5, w: 30
   },
@@ -25,17 +25,16 @@ export const collage = [
     tag: "Recuerdo",
     title: "Tú",
     src: "assets/cami.jpeg",
-    caption: "Una de esas imágenes que me recuerdan lo afortunado que soy de coincidir contigo.",
-    text: "Me gusta esta foto porque me devuelve esa sensación de admirarte en silencio. De esas veces en las que te miro y pienso: qué bonito es que estés en mi vida.",
+    caption: "Una de esas imágenes que me recuerdan lo afortunado que soy de coincidir contigo, aun recuerdo lo bella que estabas en ese momento.",
+    text: "Me gusta esta foto porque me devuelve esa sensación de admirarte en silencio. De esas veces en las que te miro y pienso: qué bonito y agradecido es tenerte en mi vida.",
     x: 36, y: 1, rot: 2.2, w: 24,
     fit: "contain",
   },
   {
-    id: "escrito-colchon-1",
+    id: "nota-viaje",
     type: "writing",
-    tag: "Debajo del Colchón",
+    tag: "Cronicas del viajero",
     title: "Un viaje bonito",
-    date: "Noviembre · 29",
     text: "Después de habernos conocido fuera del país por 3 días, nos hizo falta más tiempo para compartir juntos. Como se comentó en una de esas largas noches hablando: \"necesitamos generar recuerdos juntos\". De las cosas que me gustan, esta es una de las más simples y más bonitas: estar junticos haciendo lo que nos gusta.",
     caption: "un escrito que también vive aquí",
     x: 66, y: 3, rot: -1.5, w: 30
@@ -49,6 +48,18 @@ export const collage = [
     caption: "lo que siento, sin rodeos",
     x: 5, y: 24, rot: 1.8, w: 28
   },
+     
+
+  {
+    id: "nota-conexion",
+    type: "note",
+    tag: "Nuestra conexión",
+    title: "Entre millones de conexiones, siempre elegiría la nuestra",
+    text: "Me acuerdo de que apenas llevábamos una semana de conocernos y yo ya estaba pensando en cómo demostrarte todo ese cariño que empezaba a sentir por vos. Quería encontrar alguna manera de estar cerquita, incluso con toda esa distancia de por medio.Por eso me hacía tanta ilusión verte avanzar por cada stage, ver tu carita de alegría cada vez que resolvías un puzzle y sentir que estaba compartiendo ese ratito con vos, aunque fuera desde lejos. No sé cómo explicarlo, pero verte disfrutar cada reto me hacía sentir demasiado feliz, como si cada nivel que pasabas también fuera un pequeño logro mío.",
+    caption: "Tu frase: Desbloqueaste mi lado detallista",
+    x: 15, y: 30, rot: 1.5, w: 28
+  },
+
   {
     id: "foto-sushi",
     type: "photo",
@@ -132,7 +143,7 @@ export const collage = [
     type: "photo",
     tag: "Nosotros",
     title: "El despertar de una rumba",
-    src: "",
+    src: "assets/rumbita.jpeg",
     caption: "una noche para guardar",
     text: "Espacio para una foto de esa rumba. De esas noches que se quedan vivas en la memoria.",
     x: 4, y: 88, rot: 2.3, w: 24

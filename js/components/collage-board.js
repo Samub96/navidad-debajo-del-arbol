@@ -299,7 +299,7 @@ function openPiece(piece) {
     <div class="collage-modal__text">
       ${piece.date ? `<p class="collage-modal__date">${escapeHtml(piece.date)}</p>` : ""}
       <p>${escapeHtml(piece.text || "")}</p>
-      ${piece.type === "writing" ? `<p class="handwritten" style="margin-top:1.4rem;font-size:1.25rem;color:var(--wine)">un pedacito de Debajo del Colchón, guardado en este árbol</p>` : ""}
+      ${piece.type === "writing" ? `<p class="handwritten" style="margin-top:1.4rem;font-size:1.25rem;color:var(--wine)">Pequeños detalles que guardo con cariño</p>` : ""}
       ${piece.type === "note" ? `<p class="handwritten" style="margin-top:1.4rem;font-size:1.25rem;color:var(--wine)">${escapeHtml(piece.caption || "con cariño")}</p>` : ""}
     </div>`;
 

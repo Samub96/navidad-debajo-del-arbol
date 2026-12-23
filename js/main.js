@@ -15,7 +15,7 @@ function mountFooter(root) {
       <p class="footer__essence">Debajo del Colchón guarda sus escritos.<span class="footer__star">${starSvg()}</span>Debajo del Árbol guarda lo que siento por ti.</p>
       <a class="nav__link" href="#inicio">Volver al principio ↑</a>
     </div>
-    <p class="footer__watermark handwritten">hecho con mucho amor, para ti · de parte de niño ComSoc</p>`;
+    <p class="footer__watermark handwritten">hecho con mucho amor, para ti · de parte de Samu</p>`;
 }
 
 mountNavigation(qs("#nav-root"));
