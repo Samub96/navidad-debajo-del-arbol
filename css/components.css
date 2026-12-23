@@ -805,7 +805,7 @@ object-position: center;}
   width: 100%;
   max-width: 1040px;
   margin-inline: auto;
-  aspect-ratio: 1 / 1.9;
+  min-height: 900px;
   border: 1px solid rgba(73, 58, 50, 0.14);
   background:
     repeating-linear-gradient(0deg, transparent, transparent 27px, rgba(73, 58, 50, 0.035) 28px),

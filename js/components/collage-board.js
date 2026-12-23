@@ -7,7 +7,7 @@ import { qs, qsa, escapeHtml } from "../lib/dom.js";
 import { observeReveals } from "../lib/motion.js";
 import { openStoryDialog } from "../lib/dialog.js";
 
-const STORAGE_KEY = "navidad-debajo-del-arbol:collage-positions:v1";
+const STORAGE_KEY = "navidad-debajo-del-arbol:collage-positions:v2";
 const CLICK_GUARD_MS = 250;
 
 function loadPositions() {
@@ -60,6 +60,43 @@ function pieceInner(piece) {
   return `<span class="collage-piece__tape" aria-hidden="true"></span><span class="collage-piece__meta">${tag}${title}<span class="collage-piece__excerpt">${preview}${(piece.text || "").length > 110 ? "…" : ""}</span></span>`;
 }
 
+// Espacio de coordenadas original: el tablero usaba aspect-ratio 1/1.9,
+// así que "y%" se interpretaba como % de (ancho * 1.9). Lo mantenemos
+// para que los datos y posiciones guardadas sigan siendo compatibles.
+const BOARD_RATIO = 1.9;
+
+function layoutPieces(board, pieces) {
+  if (!board || !pieces.length) return;
+  const desktop = window.matchMedia("(min-width: 721px)");
+  if (!desktop.matches) {
+    board.style.height = "";
+    pieces.forEach((piece) => {
+      piece.style.left = "";
+      piece.style.top = "";
+    });
+    return;
+  }
+
+  const boardWidth = board.getBoundingClientRect().width || 1;
+  const refHeight = boardWidth * BOARD_RATIO;
+
+  pieces.forEach((piece) => {
+    const x = parseFloat(piece.style.getPropertyValue("--x")) || 0;
+    const y = parseFloat(piece.style.getPropertyValue("--y")) || 0;
+    piece.style.left = `${(x / 100) * boardWidth}px`;
+    piece.style.top = `${(y / 100) * refHeight}px`;
+  });
+
+  // Ajustar altura del tablero al contenido real (fit).
+  let maxBottom = 0;
+  pieces.forEach((piece) => {
+    const top = parseFloat(piece.style.top) || 0;
+    maxBottom = Math.max(maxBottom, top + piece.offsetHeight);
+  });
+  const padding = Math.max(56, boardWidth * 0.06);
+  board.style.height = `${Math.ceil(Math.max(refHeight, maxBottom + padding))}px`;
+}
+
 export function mountCollageBoard(root) {
   if (!root) return;
 
@@ -76,7 +113,8 @@ export function mountCollageBoard(root) {
     <div class="chapter-header reveal">
       <span class="eyebrow chapter-header__eyebrow">I · El collage</span>
       <h2 class="chapter-header__title display" id="collage-title">Lo que eres<br>para mí</h2>
-      <p class="chapter-header__lead">Fotos, notas y pedacitos de lo que escribo: un collage navideño para recordarte lo importante que eres para mí y para mi vida. Arrástralos como quieras.</p>
+      <p class="chapter-header__lead"> Foticos, recuerdos, mensajitos y pedacitos de lo hemos vivido. Un poquito de nosotros y que guardo con cariño.
+      </p>
       <span class="chapter-header__note handwritten">debajo del colchón se escriben historias… debajo del árbol, lo que siento por ti</span>
     </div>
 
@@ -112,6 +150,21 @@ export function mountCollageBoard(root) {
   });
 
   enableDragging(board, pieces, positions);
+  layoutPieces(board, pieces);
+
+  // Reajustar cuando cambie el tamaño (las piezas se posicionan respecto al ancho).
+  let resizeTimer;
+  window.addEventListener("resize", () => {
+    window.clearTimeout(resizeTimer);
+    resizeTimer = window.setTimeout(() => layoutPieces(board, pieces), 120);
+  });
+
+  // Reajustar cuando carguen las imágenes (cambian la altura real de las piezas).
+  qsa("img", board).forEach((img) => {
+    if (img.complete) return;
+    img.addEventListener("load", () => layoutPieces(board, pieces), { once: true });
+    img.addEventListener("error", () => layoutPieces(board, pieces), { once: true });
+  });
 
   qs(".collage-board__reset", root)?.addEventListener("click", () => {
     try {
@@ -124,6 +177,8 @@ export function mountCollageBoard(root) {
       piece.style.setProperty("--x", `${piece.dataset.x}%`);
       piece.style.setProperty("--y", `${piece.dataset.y}%`);
     });
+    // Esperar al reflow para medir con las posiciones originales.
+    requestAnimationFrame(() => layoutPieces(board, pieces));
   });
 
   observeReveals(root);
@@ -136,18 +191,22 @@ function enableDragging(board, pieces, positions) {
   const desktop = window.matchMedia("(min-width: 721px)");
   let drag = null;
 
-  function sizeOf(piece, boardRect) {
+  function limitsFor(piece, boardRect) {
+    const boardW = boardRect.width || 1;
     return {
-      w: (piece.offsetWidth / boardRect.width) * 100,
-      h: (piece.offsetHeight / boardRect.height) * 100,
-      boardW: boardRect.width,
-      boardH: boardRect.height
+      w: (piece.offsetWidth / boardW) * 100,
+      boardW,
+      refH: boardW * BOARD_RATIO
     };
   }
 
   function place(piece, x, y, limits) {
-    piece.style.setProperty("--x", `${clamp(x, 0, 100 - limits.w).toFixed(2)}%`);
-    piece.style.setProperty("--y", `${clamp(y, 0, 100 - limits.h).toFixed(2)}%`);
+    const nextX = clamp(x, 0, 100 - limits.w);
+    const nextY = Math.max(0, y); // el tablero crece hacia abajo si hace falta
+    piece.style.setProperty("--x", `${nextX.toFixed(2)}%`);
+    piece.style.setProperty("--y", `${nextY.toFixed(2)}%`);
+    piece.style.left = `${(nextX / 100) * limits.boardW}px`;
+    piece.style.top = `${(nextY / 100) * limits.refH}px`;
   }
 
   function remember(piece) {
@@ -161,7 +220,7 @@ function enableDragging(board, pieces, positions) {
   pieces.forEach((piece) => {
     piece.addEventListener("pointerdown", (event) => {
       if (!desktop.matches || event.button !== 0) return;
-      const limits = sizeOf(piece, board.getBoundingClientRect());
+      const limits = limitsFor(piece, board.getBoundingClientRect());
       drag = {
         piece,
         pointerId: event.pointerId,
@@ -185,7 +244,7 @@ function enableDragging(board, pieces, positions) {
       place(
         piece,
         drag.startX + (dx / drag.limits.boardW) * 100,
-        drag.startY + (dy / drag.limits.boardH) * 100,
+        drag.startY + (dy / drag.limits.refH) * 100,
         drag.limits
       );
     });
@@ -199,6 +258,7 @@ function enableDragging(board, pieces, positions) {
       if (moved) {
         piece.dataset.dragEndAt = String(performance.now());
         remember(piece);
+        layoutPieces(board, pieces); // expande el tablero si se bajó una pieza
       }
     };
 
@@ -215,7 +275,7 @@ function enableDragging(board, pieces, positions) {
       const delta = deltas[event.key];
       if (!delta || !desktop.matches) return;
       event.preventDefault();
-      const limits = sizeOf(piece, board.getBoundingClientRect());
+      const limits = limitsFor(piece, board.getBoundingClientRect());
       place(
         piece,
         parseFloat(piece.style.getPropertyValue("--x")) + delta[0],
@@ -223,6 +283,7 @@ function enableDragging(board, pieces, positions) {
         limits
       );
       remember(piece);
+      layoutPieces(board, pieces);
     });
   });
 }
