@@ -57,7 +57,7 @@ export const collage = [
     title: "Entre millones de conexiones, siempre elegiría la nuestra",
     text: "Me acuerdo de que apenas llevábamos una semana de conocernos y yo ya estaba pensando en cómo demostrarte todo ese cariño que empezaba a sentir por vos. Quería encontrar alguna manera de estar cerquita, incluso con toda esa distancia de por medio.Por eso me hacía tanta ilusión verte avanzar por cada stage, ver tu carita de alegría cada vez que resolvías un puzzle y sentir que estaba compartiendo ese ratito con vos, aunque fuera desde lejos. No sé cómo explicarlo, pero verte disfrutar cada reto me hacía sentir demasiado feliz, como si cada nivel que pasabas también fuera un pequeño logro mío.",
     caption: "Tu frase: Desbloqueaste mi lado detallista",
-    x: 15, y: 30, rot: 1.5, w: 28
+    x: 12, y: 35, rot: 1.5, w: 28
   },
 
   {
@@ -86,25 +86,26 @@ export const collage = [
     title: "Un fin de semana inolvidable",
     src: "assets/ibague.jpeg",
     caption: "Un recuerdo que se quedó conmigo.",
-    text: "Hay momentos que se guardan solos. Este es uno de esos que me recuerda por qué me gusta tanto compartir la vida contigo.",
+    text: "Tantas expectativas de volver a verte, cada noche interminable hablando, para luego hacer realidad todo, volver a ver esa carita que tanto me gusta.",
     x: 4, y: 46, rot: -1.6, w: 24
   },
   {
     id: "escrito-colchon-2",
     type: "writing",
     tag: "Debajo del Colchón",
-    title: "Diciembre y tú",
+    title: "Diciembre contigo",
     date: "Diciembre",
-    text: "Diciembre llega siempre con prisa, pero este año me quedo con otra cosa: la sensación de que el frío se lleva mejor acompañado. Si guardo algo de este mes, que sea eso: las ganas de volver, de quedarme un rato más y de compartirlo contigo.",
+    text: "  Diciembre siempre llega con prisa, pero este año quiero quedarme con algo distinto:  la sensación de que hasta el calor  se vuelve más amable cuando estoy contigo. Si algo quiero guardar de este mes,  que sean esos pequeños momentos,  las ganas de volver a verte,  de quedarme cinco minutos más  y de encontrar cualquier excusa  para seguir compartiendo contigo. Porque, entre tantas cosas que trae diciembre,  descubrí que hay momentos  que uno no quisiera terminar.",
     caption: "un recorte para este árbol",
     x: 35, y: 46, rot: 1.2, w: 28
   },
   {
     id: "nota-cierre",
-    type: "note",
+    type: "photo",
     tag: "Siempre",
-    title: "Debajo del árbol",
-    text: "Debajo del Colchón guardas tus escritos. Debajo de este árbol quería dejarte lo mío: gratitud, cariño y la certeza de que eres una parte muy especial de mi vida.",
+    src: "assets/sesi.jpeg",
+    title: "Lo hermosa que eres",
+    text: "Lo hermosa que eres, cada momento a tu lado se convierte en un recuerdo valioso.",
     caption: "con amor",
     x: 67, y: 48, rot: -2.2, w: 27
   },

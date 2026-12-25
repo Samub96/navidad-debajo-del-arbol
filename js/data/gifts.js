@@ -54,19 +54,7 @@ export const gifts = [
       { type: "note", text: "Abre la siguiente carta →" }
     ]
   },
-  {
-    id: "diciembre",
-    number: "04",
-    icon: "winter",
-    title: "Diciembre y tú",
-    teaser: "Un escrito sobre la Navidad, el frío y lo que significa compartirlo.",
-    blocks: [
-      { type: "paragraph", text: "Diciembre tiene una manera propia de hacer que todo parezca más cerca. Las calles se llenan de luces que no sirven para nada y, sin embargo, uno se queda mirándolas. Quizá porque nos recuerdan que todavía sabemos ilusionarnos con cosas pequeñas." },
-      { type: "paragraph", text: "Si tengo que pensar en esta Navidad, no me vienen imágenes de grandes gestos. Me viene una conversación que se alargó más de lo previsto, el sonido de la puerta al cerrarse, esa costumbre nuestra de decir «ya es tarde» y quedarnos cinco minutos más." },
-      { type: "quote", text: "Compartir un momento no es estar en el mismo sitio. Es estar en el mismo tiempo." },
-      { type: "paragraph", text: "Esto es lo que quería dejar escrito: que diciembre se llama así, pero que lo que lo hace especial tiene tu nombre." }
-    ]
-  },
+  
   {
     id: "planes",
     number: "05",

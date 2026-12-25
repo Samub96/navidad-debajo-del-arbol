@@ -72,7 +72,7 @@ function renderBlock(block) {
 export function createGiftCard(gift) {
   return `
     <button class="gift-card reveal" type="button" data-gift="${escapeHtml(gift.id)}">
-      <span class="gift-card__index">${escapeHtml(gift.number)} / 05</span>
+      <span class="gift-card__index">${escapeHtml(gift.number)} / 04</span>
       ${icons[gift.icon] || icons.letter}
       <span class="gift-card__title">${escapeHtml(gift.title)}</span>
       <span class="gift-card__teaser">${escapeHtml(gift.teaser)}</span>
