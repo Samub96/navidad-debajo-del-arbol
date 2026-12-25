@@ -136,7 +136,7 @@ export const collage = [
     title: "Un hermoso reencuentro en Ibagué",
     src: "assets/noche.jpeg",
     caption: "volver a verte siempre se siente bien",
-    text: "Aquí va una foto de ese reencuentro. De los momentos que hacen que la espera valga la pena.",
+    text: "Despues de interminables noches de espera (lo cual fue eterno) tantas ilusiones, expectativas y planes en borrador como si fueramos millonarios de nuestro reencuentro, por fin se dió, fue bastante random por que teniamos planeado desde un inicio vernos en el terminal, pero no contabamos en que la Linea estuviera con trafico de +3 horas de parte mia... aun recuerdo cuando nos dimos nuestro primer beso durante la actividad de Dalila, cuando fuimos al airbnb de borondo, nuestro primer encuentro ... fue bonito esperaba con tantas ansias volver a ver a la chica que tanto quiero ",
     x: 69, y: 68, rot: -1.4, w: 24
   },
   {
@@ -146,7 +146,7 @@ export const collage = [
     title: "El despertar de una rumba",
     src: "assets/rumbita.jpeg",
     caption: "una noche para guardar",
-    text: "Espacio para una foto de esa rumba. De esas noches que se quedan vivas en la memoria.",
+    text: " Fue la primera vez que no tuve que recurrir al alchol para pasar bien una rumba, tengo que ser sincero que al inicio estaba dudoso de si podría divertirme sin beber, por eso me veia como intranquilo, pero al final con tenerte a mi lado, me senti muy comodo y finalmente el cruce de risas, tamarindo, gatorade fueron buenos momentos que se quedan grabados en la memoria.",
     x: 4, y: 88, rot: 2.3, w: 24
   },
   {
@@ -156,7 +156,7 @@ export const collage = [
     title: "La adopción de Cristhian",
     src: "assets/cristian.jpeg",
     caption: "un momento nuestro",
-    text: "Aquí va una foto de ese día. Un recuerdo que merece su lugar en este collage.",
+    text: "Fue un momento muy chistoso el hecho que cristian se haya colado en la actividad, practicamente pareciamos como si fueramos padres de el buscando que disfrutara el viaje, nos dañó momentos como pareja como la del la rueda y en tu casa con los premios... pero independiente a eso me gustó esa experiencia tratando de comportarnos como adultos responsables y divertidos al mismo tiempo.",
     x: 37, y: 89, rot: -1.7, w: 24
   },
   {
@@ -166,7 +166,7 @@ export const collage = [
     title: "Trasnocho de premios",
     src: "assets/premios.jpeg",
     caption: "cansancio feliz",
-    text: "Espacio para una foto de ese trasnocho. De los que valen la pena cuando se viven contigo.",
+    text: "Fue bonito compartir ese trasnocho contigo, puede que sea algo de IEEE pero la idea de hacer cositas juntos, siempre me llena de alegría, desde ir por los premios, recoger los pasteles, hasta ser como modelo de cabeza para alinear el sombrero vueltiao con el logo de IEEE, verte fijamente a los ojos por por un buen tiempo, confirmó lo mucho que tu me encantas.",
     x: 69, y: 88, rot: 1.5, w: 24
   },
   {
@@ -176,7 +176,7 @@ export const collage = [
     title: "LA CABAÑA",
     src: "assets/cabana.jpeg",
     caption: "un lugar para recordar",
-    text: "Aquí va una foto de la cabaña. Un pedacito de tiempo que quiero guardar contigo.",
+    text: "La verdad, no tengo mucho que comentar ahi, solo recuerdo el 40% de lo que vivimos allí, solo sé que por culpa del antioqueño me asinceré mucho contigo mostré un lado que normalmente no dejo ver, lo poco que hablamos (lo que recuerdo) aseguró que tu eres la chica que realmente quiero a mi lado.",
     x: 4, y: 108, rot: -2.4, w: 24
   },
   {
@@ -186,7 +186,7 @@ export const collage = [
     title: "El último tour",
     src: "assets/puerto.jpeg",
     caption: "un cierre que se sintió grande",
-    text: "Espacio para una foto de ese último tour. De esos momentos que se quedan para siempre.",
+    text: "Desde que nos levantamos en la cabaña ya sabiamos que la cuenta regresiva estaba llegando a su fin, entonces solo me concentré en disfrutar cada momento contigo por que sabia que la proxima vez que nos viéramos sería en otro contexto y en otro tiempo, atesoro cada instante que compartimos en ese último tour.",
     x: 37, y: 109, rot: 2.0, w: 24
   },
   {
@@ -196,17 +196,17 @@ export const collage = [
     title: "Una triste despedida",
     src: "assets/mirador.jpeg",
     caption: "doler también es querer",
-    text: "Aquí va una foto de ese momento. Porque hasta las despedidas dicen lo importante que eres para mí.",
+    text: "Como todo ending de cualquier serie, se siente un vacío saber que volveremos a nustras vidas cotidianas, todo lo que vivimos juntos fue muy bonito.  Esto no es una despedida, es un hasta luego. como me dijiste hace un tiempo \" no te libraras de mi tan facilmente\" y la verdad no me libraré de ti, porque eres parte de mi vida.",
     x: 69, y: 108, rot: -1.3, w: 24
   },
   {
     id: "foto-nuevo-comienzo",
-    type: "note",
+    type: "photo",
     tag: "Nosotros",
     title: "Un nuevo comienzo para construir y vivir juntos",
    
     caption: "lo que viene, contigo",
-    text: "Espacio para una foto de este nuevo comienzo. Lo más bonito es saber que lo queremos construir y vivir juntos.",
+    text: "Dejaré adrede esta nota vacía como promesa de que este nuevo año será nuestro, lleno de momentos que construiremos juntos y que nos recordarán lo mucho que nos queremos.",
     x: 35, y: 130, rot: 1.1, w: 28
   }
 ];

@@ -18,33 +18,34 @@ import { songs } from "./songs.js";
 
 export const gifts = [
   {
-    id: "palabras",
-    number: "01",
-    icon: "letter",
-    title: "Palabras que no te he dicho",
-    teaser: "Las que se quedaron a medio camino entre la cabeza y la boca. Ahora tienen papel.",
-    blocks: [
-      { type: "paragraph", text: "Hay frases que se ensayan en silencio y nunca llegan. tal vez por temor, por duda o por la simple razón de que no se atreven a salir. Este regalo es simplemente un sitio donde dejarlas salir." },
-      { type: "quote", text: "Basicamente  sabes lo que siento por ti, pero eso no quita que me guste decirlo." },
-      { type: "paragraph", text: "No sé si haya muchas cosas que todavía no sepas de lo que siento por ti. Siempre he intentado ser directo con mis sentimientos y demostrarte lo importante que eres para mí. Ha sido tan bonito coincidir contigo que, sinceramente, pocas cosas me quedan por decirte. Quizás lo único que no te he dicho con suficiente claridad es que me ilusiona imaginar una vida a tu lado; tanto, que si algún día se presenta la oportunidad, sería capaz de hacer mis maletas, dejar muchas cosas atrás y comenzar una nueva etapa contigo. No sé qué nos tenga preparado el futuro, pero sí sé que me encantaría seguir construyéndolo contigo" },
-      { type: "note", text: "Abre la siguiente carta →" }
-    ]
-  },
-  {
-    id: "recuerdos-gallery",
-    number: "02",
-    icon: "photos",
-    title: "Cosas que guardaría para siempre",
-    teaser: "Una galería pequeña de instantes que no necesitan explicación.",
-    blocks: [
-      { type: "paragraph", text: "La noche de gala fue, sin duda, uno de esos recuerdos que se quedan guardados para siempre. Solo nosotros conocemos todo el contexto de lo que pasó aquella noche, pero hay algo que difícilmente podría olvidar: cómo te veías con ese vestido. Tenías una combinación de elegancia, porte y encanto que me dejó completamente embobado. No sé si en ese momento teníamos muy claro qué estaba pasando entre nosotros; recuerdo incluso que intentaba hacerme el desentendido con algunas indirectas tuyas para evitar cualquier momento incómodo. Pero, siendo sincero, desde aquella noche algo cambió en mi cabeza. Me costaba dejar de mirarte y creo que, sin darme cuenta, ya estabas haciendo un desastre bastante bonito en mi cabeza, cambiaste mi quimica." },
-      { type: "photo", src: "assets/cami.jpeg", caption: "Lo sexy que estabas en ese vestido" },
-      
-    ]
-  },
+  id: "palabras",
+  number: "01",
+  icon: "letter",
+  title: "Palabras que no te he dicho",
+  teaser: "Las que se quedaron dando vueltas en mi cabeza y que hoy, por fin, encuentran dónde quedarse.",
+  blocks: [
+    {
+      type: "paragraph",
+      text: "Hay cosas que uno piensa mil veces, ensaya mientras camina, mientras se baña o antes de dormir, pero que cuando llega el momento de decirlas simplemente no salen. A veces por pena, otras porque no encuentra uno cómo explicarlas. Así que quise dejarte este rinconcito para esas palabras que todavía tengo guardadas."
+    },
+    {
+      type: "quote",
+      text: "Básicamente ya sabes lo que siento por ti, pero eso no quita que me encante recordártelo."
+    },
+    {
+      type: "paragraph",
+      text: "No sé si todavía haya muchas cosas que no sepas de lo que siento por vos. Creo que he sido bastante transparente con eso, y es que, ¿cómo no serlo? Ha sido tan bonito coincidir contigo, conocerte de a poquitos, descubrir tus ocurrencias, tus bailes, tus gestos y todas esas cositas que te hacen ser Cami.\n\nPero hay algo que quizás no te he dicho con suficiente claridad: me hace mucha ilusión imaginar todo lo que todavía podríamos vivir juntos. Me emociona pensar en conocer lugares nuevos, compartir domingos sin ningún plan, salir a comer cualquier bobadita, acompañarte en tus días buenos y también estar ahí cuando las cosas no salgan tan bonito.\n\nY  si algún día la vida nos pone frente a la oportunidad de empezar una aventura en otro lugar, de hacer maletas y construir una nueva historia, me encantaría que fuera de tu mano. No porque quiera dejar de lado lo que soy, sino porque me parece una aventura muy bonita la posibilidad de descubrir el mundo a tu lado.\n\nNo tengo ni idea de qué nos tenga preparado la vida, tampoco quiero adelantarme a escribir capítulos que todavía no llegan. Pero sí quiero que sepas que me ilusiona pensarlos, que me gusta imaginarte en mis planes y que, si algo quisiera pedirle al tiempo, sería que nos regale muchos más momentos para seguir conociéndonos, queriéndonos y compartiendo esta locura tan bonita de coincidir."
+    },
+    {
+      type: "note",
+      text: "Y todavía tengo muchas cositas más por decirte →"
+    }
+  ]
+},
+  
   {
     id: "canciones",
-    number: "03",
+    number: "02",
     icon: "music",
     title: "Canciones que tienen tu nombre",
     teaser: "Una colección musical con dedicatorias escritas a mano.",
@@ -57,7 +58,7 @@ export const gifts = [
   
   {
     id: "planes",
-    number: "05",
+    number: "03",
     icon: "plans",
     title: "Lo que todavía nos falta vivir",
     teaser: "Una lista corta de planes guardados para después.",
