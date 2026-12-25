@@ -45,7 +45,7 @@ export const collage = [
     tag: "Mi vida",
     title: "Lo que cambió contigo",
     text: "Contigo aprendí que lo importante no siempre hace ruido. A veces es una conversación que se alarga, un plan improvisado o la calma de saber que estás. Eres importante para mi vida porque le das sentido a los días normales y haces que quiera construir cosas bonitas a tu lado.",
-    caption: "lo que siento, sin rodeos",
+    caption: "Cambiaste la quimica de mi cabeza",
     x: 5, y: 24, rot: 1.8, w: 28
   },
      
@@ -67,7 +67,7 @@ export const collage = [
     title: "Nuestra primera cita",
     src: "assets/sushi.jpeg",
     caption: "Sushi, risas y tiempo compartido.",
-    text: "Esa noche me gustó por lo fácil que se sintió todo. Entre risas, conversaciones y compañía, descubrí lo bonito que era compartir mi tiempo contigo.",
+    text: "Esa noche me gustó por que compartimos nuestra \"primera cita\" pidiendo cada uno un sushi. Entre risas, conversaciones, compañía, e IEEE descubrí lo bonito que era compartir mi tiempo contigo.",
     x: 37, y: 22, rot: -2.8, w: 24
   },
   {
@@ -75,7 +75,7 @@ export const collage = [
     type: "note",
     tag: "Navidad",
     title: "Mi deseo de diciembre",
-    text: "Este diciembre no quería regalarte solo algo que se envuelve. Quería regalarte algo que te mostrara lo mucho que te valoro. Mi deseo es simple: seguir sumando recuerdos contigo, cuidar lo nuestro y elegirte también en los días pequeños.",
+    text: "Este diciembre no quería regalarte solo algo que se envuelve. Quería regalarte algo que te mostrara lo mucho que te valoro. Mi deseo es simple: seguir sumando recuerdos contigo, cuidar lo nuestro y cada dia crecer juntos, construyendo nuestra historia .",
     caption: "debajo del árbol",
     x: 66, y: 25, rot: 2.4, w: 28
   },
@@ -113,19 +113,19 @@ export const collage = [
     type: "photo",
     tag: "Recuerdo",
     title: "Cuando te conocí en la SBRM",
-    src: "",
+    src: "assets/sbrm.jpeg",
     caption: "donde empezó esta historia",
     text: "Aquí va una foto de ese día. Uno de esos recuerdos que marcan un antes y un después.",
     x: 4, y: 68, rot: -2.1, w: 24
   },
   {
     id: "foto-borrachera",
-    type: "photo",
+    type: "note",
     tag: "Nosotros",
     title: "La primera borrachera juntos",
-    src: "",
+    
     caption: "risas que todavía me suenan",
-    text: "Espacio para una foto de esa noche. De esas que se recuerdan con una sonrisa.",
+    text: "Esa noche que en la cabaña que aun recuerdo aproximadamente el 40% de lo que pasó, pero que se quedó grabada en mi memoria y en un video que incluso no supero la muñequera que me diste.",
     x: 37, y: 67, rot: 1.8, w: 24
   },
   {
@@ -133,7 +133,7 @@ export const collage = [
     type: "photo",
     tag: "Reencuentro",
     title: "Un hermoso reencuentro en Ibagué",
-    src: "",
+    src: "assets/noche.jpeg",
     caption: "volver a verte siempre se siente bien",
     text: "Aquí va una foto de ese reencuentro. De los momentos que hacen que la espera valga la pena.",
     x: 69, y: 68, rot: -1.4, w: 24
@@ -153,7 +153,7 @@ export const collage = [
     type: "photo",
     tag: "Recuerdo",
     title: "La adopción de Cristhian",
-    src: "",
+    src: "assets/cristian.jpeg",
     caption: "un momento nuestro",
     text: "Aquí va una foto de ese día. Un recuerdo que merece su lugar en este collage.",
     x: 37, y: 89, rot: -1.7, w: 24
@@ -163,7 +163,7 @@ export const collage = [
     type: "photo",
     tag: "Nosotros",
     title: "Trasnocho de premios",
-    src: "",
+    src: "assets/premios.jpeg",
     caption: "cansancio feliz",
     text: "Espacio para una foto de ese trasnocho. De los que valen la pena cuando se viven contigo.",
     x: 69, y: 88, rot: 1.5, w: 24
@@ -173,7 +173,7 @@ export const collage = [
     type: "photo",
     tag: "Recuerdo",
     title: "LA CABAÑA",
-    src: "",
+    src: "assets/cabana.jpeg",
     caption: "un lugar para recordar",
     text: "Aquí va una foto de la cabaña. Un pedacito de tiempo que quiero guardar contigo.",
     x: 4, y: 108, rot: -2.4, w: 24
@@ -183,7 +183,7 @@ export const collage = [
     type: "photo",
     tag: "Nosotros",
     title: "El último tour",
-    src: "",
+    src: "assets/puerto.jpeg",
     caption: "un cierre que se sintió grande",
     text: "Espacio para una foto de ese último tour. De esos momentos que se quedan para siempre.",
     x: 37, y: 109, rot: 2.0, w: 24
@@ -193,17 +193,17 @@ export const collage = [
     type: "photo",
     tag: "Recuerdo",
     title: "Una triste despedida",
-    src: "",
+    src: "assets/mirador.jpeg",
     caption: "doler también es querer",
     text: "Aquí va una foto de ese momento. Porque hasta las despedidas dicen lo importante que eres para mí.",
     x: 69, y: 108, rot: -1.3, w: 24
   },
   {
     id: "foto-nuevo-comienzo",
-    type: "photo",
+    type: "note",
     tag: "Nosotros",
     title: "Un nuevo comienzo para construir y vivir juntos",
-    src: "",
+   
     caption: "lo que viene, contigo",
     text: "Espacio para una foto de este nuevo comienzo. Lo más bonito es saber que lo queremos construir y vivir juntos.",
     x: 35, y: 130, rot: 1.1, w: 28
